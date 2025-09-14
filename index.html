@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+          classes in javascript  
+        </title>
+    </head>
+    <body>
+        
+        <button onclick="submission()">submission</button>
+        <button onclick="cancellation()">cancellation</button>
+        <button onclick="bookflight()">bookflight</button>
+
+
+        <script>
+            class railway {
+
+
+                sumbit(name,ticket) {
+                    alert("form has been submitted by "+ name +  "and the ticket number is" + ticket )
+                }
+                cancel(name, ticket) {
+                    alert("form has been cancelled by " + name + "and the ticket number is" + ticket )
+                }
+            }
+
+            class flight extends railway {
+                fly(name,ticket) {
+                    alert("flight has been booked by " + name + "and the ticket number is" + ticket)
+                }
+            }
+
+            function submission() {
+                var diel = new railway
+                diel.sumbit("diel"  ,  "B4")
+            }
+
+            function cancellation(){
+                var shaurya = new railway 
+                shaurya.cancel("shaurya" , "C1")
+            }
+
+            function bookflight(){
+                var alex = new flight
+                alex.sumbit("alex" , "D2")
+            }
+
+
+
+
+        </script>
+    </body>
+</html>
